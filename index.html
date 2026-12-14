@@ -1,285 +1,370 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Lucía cumple 5 años 🧚🏻‍♀️</title>
+  <meta property="og:title" content="¡Leah y Lucia te invitan!">
+  <meta property="og:description" content="Ven a celebrar con nosotras un día mágico.">
+  <meta property="og:image" content="https://estradabrittany68-spec.github.io/Fiesta-leah/tinkerbell.jpg">
 
-    <!-- Vista previa de WhatsApp -->
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="🧚🏻‍♀️ Lucía cumple 5 años">
-    <meta property="og:description"
-    content="¡Estás invitado a una celebración mágica! Te esperamos el 20 de diciembre. ✨">
-    <meta property="og:image"
-    content="https://estradabrittany68-spec.github.io/Fiesta-lucia/tinkerbell.jpg">
-    <meta property="og:image:alt" content="Campanita - Invitación de Lucía">
-    <meta property="og:url"
-    content="https://estradabrittany68-spec.github.io/Fiesta-lucia/">
-    <meta name="twitter:card" content="summary_large_image">
+  <title>Invitación de Leah y Lucia</title>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 25px 12px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Trebuchet MS', sans-serif;
 
-        body {
-            min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            padding: 25px 15px;
-            font-family: 'Poppins', sans-serif;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.30), rgba(255,255,255,0.30)),
+        url("tinkerbell.jpg");
 
-            background:
-                linear-gradient(
-                    rgba(230, 245, 233, 0.35),
-                    rgba(252, 228, 237, 0.35)
-                ),
-                url("tinkerbell.jpg") center / cover fixed;
-        }
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      color: #53616b;
+    }
 
-        .invitacion {
-            width: 100%;
-            max-width: 480px;
-            padding: 35px 25px;
-            text-align: center;
-            border-radius: 25px;
-            background: rgba(255, 255, 255, 0.88);
-            box-shadow: 0 8px 30px rgba(80, 100, 80, 0.18);
-            border: 2px solid rgba(255, 255, 255, 0.8);
-        }
+    .invitacion {
+      width: 100%;
+      max-width: 500px;
+      padding: 28px 22px;
+      text-align: center;
+      background: rgba(255,255,255,0.91);
+      border: 3px solid white;
+      border-radius: 28px;
+      box-shadow: 0 8px 30px rgba(80,120,150,0.18);
+    }
 
-        .estrella {
-            font-size: 30px;
-            margin-bottom: 8px;
-        }
+    h1 {
+      font-size: 30px;
+      color: #7a9dba;
+      margin: 8px 0 20px;
+    }
 
-        .subtitulo {
-            color: #83a98b;
-            font-size: 14px;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-        }
+    .mensaje {
+      font-size: 17px;
+      line-height: 1.6;
+      margin: 18px 0;
+    }
 
-        h1 {
-            color: #79a77f;
-            font-size: 42px;
-            margin: 8px 0;
-        }
+    .cumpleanera {
+      margin: 25px 0;
+    }
 
-        h2 {
-            color: #d88ca9;
-            font-size: 24px;
-            margin-bottom: 18px;
-        }
+    .foto {
+      width: 190px;
+      max-width: 80%;
+      height: 170px;
+      object-fit: contain;
+      display: block;
+      margin: 0 auto 10px;
+    }
 
-        .edad {
-            font-size: 65px;
-            font-weight: 700;
-            color: #a6c9a5;
-            line-height: 1.2;
-        }
+    .leah {
+      color: #5599df;
+      font-size: 43px;
+      font-weight: bold;
+      margin: 5px 0;
+    }
 
-        .mensaje {
-            color: #777;
-            font-size: 14px;
-            line-height: 1.8;
-            margin: 18px 0;
-        }
+    .edad-leah {
+      color: #5599df;
+      font-size: 20px;
+      font-weight: bold;
+    }
 
-        .datos {
-            background: #f1f8ef;
-            border-radius: 18px;
-            padding: 18px;
-            margin: 20px 0;
-            color: #66896c;
-            line-height: 2;
-            font-size: 14px;
-        }
+    .lucia {
+      color: #65ad75;
+      font-size: 43px;
+      font-weight: bold;
+      margin: 5px 0;
+    }
 
-        .datos strong {
-            color: #d88ca9;
-        }
+    .edad-lucia {
+      color: #65ad75;
+      font-size: 20px;
+      font-weight: bold;
+    }
 
-        .separador {
-            color: #d8a4ba;
-            margin: 15px 0;
-            letter-spacing: 5px;
-        }
+    .detalles {
+      background: #f0f8ff;
+      border-radius: 20px;
+      padding: 18px 12px;
+      margin: 25px 0;
+      line-height: 1.9;
+      font-size: 16px;
+    }
 
-        form {
-            margin-top: 20px;
-            text-align: left;
-        }
+    .detalles p {
+      margin: 5px 0;
+    }
 
-        label {
-            display: block;
-            color: #789b7c;
-            font-size: 13px;
-            margin: 12px 0 6px;
-        }
+    h2 {
+      color: #83a9b9;
+      font-size: 22px;
+    }
 
-        input, select {
-            width: 100%;
-            padding: 12px;
-            border: 1px solid #d9e8d6;
-            border-radius: 12px;
-            font-family: inherit;
-            font-size: 14px;
-            outline: none;
-            background: white;
-        }
+    input, select {
+      width: 100%;
+      padding: 13px;
+      margin: 8px 0;
+      border: 1px solid #c9dfdf;
+      border-radius: 12px;
+      font-size: 15px;
+      background: white;
+    }
 
-        button {
-            width: 100%;
-            margin-top: 18px;
-            padding: 13px;
-            border: none;
-            border-radius: 14px;
-            background: #a6c9a5;
-            color: white;
-            font-family: inherit;
-            font-size: 15px;
-            font-weight: 600;
-            cursor: pointer;
-        }
+    button {
+      width: 100%;
+      padding: 14px;
+      margin-top: 12px;
+      background: linear-gradient(90deg, #83b8ed, #8acb9a);
+      color: white;
+      border: none;
+      border-radius: 14px;
+      font-size: 17px;
+      font-weight: bold;
+      cursor: pointer;
+    }
 
-        button:hover {
-            background: #8eb992;
-        }
+    button:hover {
+      opacity: 0.9;
+    }
 
-        #respuesta {
-            text-align: center;
-            font-size: 13px;
-            margin-top: 15px;
-            color: #79a77f;
-        }
+    .musica {
+      margin: 22px 0;
+    }
 
-        .final {
-            color: #d88ca9;
-            font-size: 13px;
-            margin-top: 20px;
-        }
+    .boton-musica {
+      max-width: 260px;
+      background: linear-gradient(90deg, #83b8ed, #8acb9a);
+    }
 
-        @media (max-width: 480px) {
-            .invitacion {
-                padding: 28px 20px;
-            }
+    #respuesta {
+      margin-top: 15px;
+      font-weight: bold;
+    }
 
-            h1 {
-                font-size: 36px;
-            }
-        }
-    </style>
+    .final {
+      margin-top: 22px;
+      color: #8ba6ae;
+      font-size: 15px;
+    }
+
+    @media (max-width: 380px) {
+      .leah, .lucia {
+        font-size: 36px;
+      }
+
+      h1 {
+        font-size: 26px;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-    <main class="invitacion">
+  <main class="invitacion">
 
-        <div class="estrella">✨🧚🏻‍♀️✨</div>
+    <h1>¡Estás invitado!</h1>
 
-        <p class="subtitulo">Una celebración mágica</p>
+    <p class="mensaje">
+      Queremos compartir contigo un día lleno de magia,
+      alegría y diversión.
+      ¡Acompáñanos a celebrar!
+    </p>
 
-        <h1>¡Lucía!</h1>
+    <!-- CUMPLEAÑOS DE LEAH -->
 
-        <h2>cumple años</h2>
+    <section class="cumpleanera">
 
-        <div class="edad">5</div>
+      <img
+        class="foto"
+        src="Periwinckle.jpg"
+        alt="Periwinkle"
+      >
 
-        <p class="mensaje">
-            ¡Las hadas están preparando una fiesta mágica
-            y queremos que formes parte de ella!
-            <br>
-            Acompáñanos a celebrar este día tan especial.
-        </p>
+      <div class="leah">Leah</div>
 
-        <div class="separador">✧ ✦ ✧</div>
+      <div class="edad-leah">
+        ¡Cumple 7 años!
+      </div>
 
-        <div class="datos">
-            <p>📅 <strong>Domingo 20 de diciembre de 2026</strong></p>
-            <p>⏰ <strong>11:00 de la mañana</strong></p>
-            <p>📍 <strong>Wenslao Domingues, colonia La Isla #5</strong></p>
-        </div>
+    </section>
 
-        <p class="mensaje">
-            ¡Te esperamos para vivir una aventura
-            llena de magia, alegría y diversión! 🌸
-        </p>
+    <div style="font-size: 30px; color: #86dbb8;">
+      Y
+    </div>
 
-        <div class="separador">✧ ✦ ✧</div>
+    <!-- CUMPLEAÑOS DE LUCIA -->
 
-        <h2>Confirma tu asistencia</h2>
+    <section class="cumpleanera">
 
-        <form id="formulario">
-            <label for="nombre">Nombre del invitado:</label>
-            <input
-                type="text"
-                id="nombre"
-                name="nombre"
-                placeholder="Escribe tu nombre"
-                required
-            >
+      <img
+        class="foto"
+        src="Lucia.jpg"
+        alt="Lucia"
+      >
 
-            <label for="asistencia">¿Nos acompañarás?</label>
-            <select id="asistencia" name="asistencia" required>
-                <option value="">Selecciona una opción</option>
-                <option value="Sí asistiré">Sí asistiré</option>
-                <option value="No podré asistir">No podré asistir</option>
-            </select>
+      <div class="lucia">Lucia</div>
 
-            <button type="submit">Enviar confirmación ✨</button>
-        </form>
+      <div class="edad-lucia">
+        ¡Cumple 5 años!
+      </div>
 
-        <p id="respuesta"></p>
+    </section>
 
-        <p class="final">
-            Con cariño, te esperamos 💗
-        </p>
+    <!-- DATOS DE LA FIESTA -->
 
-    </main>
+    <div class="detalles">
 
-    <script>
-        const formulario = document.getElementById("formulario");
-        const respuesta = document.getElementById("respuesta");
+      <p>📅 <strong>Domingo 20 de diciembre de 2026</strong></p>
 
-        formulario.addEventListener("submit", async function(evento) {
-            evento.preventDefault();
+      <p>⏰ <strong>11:00 a. m.</strong></p>
 
-            respuesta.textContent = "Enviando confirmación...";
+      <p>📍 <strong>Wenslao Domingues, colonia La Isla #5</strong></p>
 
-            const datos = new FormData(formulario);
+    </div>
 
-            try {
-                const resultado = await fetch(
-                    "https://formspree.io/f/xnpvdgly",
-                    {
-                        method: "POST",
-                        body: datos,
-                        headers: {
-                            "Accept": "application/json"
-                        }
-                    }
-                );
+    <!-- REPRODUCTOR DE MUSICA -->
 
-                if (resultado.ok) {
-                    respuesta.textContent = "¡Gracias por confirmar! 💗";
-                    formulario.reset();
-                } else {
-                    respuesta.textContent = "No se pudo enviar. Inténtalo nuevamente.";
-                }
+    <div class="musica">
 
-            } catch (error) {
-                respuesta.textContent = "Ocurrió un error. Inténtalo más tarde.";
+      <audio id="cancion" loop>
+        <source src="musica.mp3" type="audio/mpeg">
+        Tu navegador no puede reproducir este audio.
+      </audio>
+
+      <button
+        class="boton-musica"
+        id="botonMusica"
+        type="button"
+      >
+        🎵 Escuchar música
+      </button>
+
+    </div>
+
+    <!-- CONFIRMACION DE ASISTENCIA -->
+
+    <h2>Confirma tu asistencia 💌</h2>
+
+    <form id="formulario">
+
+      <input
+        type="text"
+        name="nombre"
+        placeholder="Nombre de quien asistirá"
+        required
+      >
+
+      <select name="asistencia" required>
+        <option value="">¿Podrás acompañarnos?</option>
+        <option value="Sí asistiré">¡Sí, ahí estaré!</option>
+        <option value="No podré asistir">No podré asistir</option>
+      </select>
+
+      <button type="submit">
+        Confirmar asistencia
+      </button>
+
+    </form>
+
+    <p id="respuesta"></p>
+
+    <div class="final">
+      ¡Esperamos verte para celebrar juntas!
+      <p>Con cariño, Leah y Lucia 💙💚</p>
+    </div>
+
+  </main>
+
+  <script>
+
+    // REPRODUCIR Y PAUSAR MUSICA
+
+    const cancion = document.getElementById("cancion");
+    const botonMusica = document.getElementById("botonMusica");
+
+    botonMusica.addEventListener("click", async () => {
+
+      if (cancion.paused) {
+
+        try {
+          await cancion.play();
+          botonMusica.textContent = "⏸ Pausar música";
+
+        } catch (error) {
+          botonMusica.textContent = "No se pudo reproducir";
+        }
+
+      } else {
+
+        cancion.pause();
+        botonMusica.textContent = "🎵 Escuchar música";
+
+      }
+
+    });
+
+    // FORMULARIO DE CONFIRMACION
+
+    const formulario = document.getElementById("formulario");
+    const respuesta = document.getElementById("respuesta");
+
+    formulario.addEventListener("submit", async function(event) {
+
+      event.preventDefault();
+
+      respuesta.textContent = "Enviando confirmación...";
+
+      const datos = new FormData(formulario);
+
+      try {
+
+        const envio = await fetch(
+          "https://formspree.io/f/xnpvdgly",
+          {
+            method: "POST",
+            body: datos,
+            headers: {
+              "Accept": "application/json"
             }
-        });
-    </script>
+          }
+        );
+
+        if (envio.ok) {
+
+          respuesta.textContent = "¡Gracias por confirmar! 💙💚";
+          formulario.reset();
+
+        } else {
+
+          respuesta.textContent = "No se pudo enviar. Intenta nuevamente.";
+
+        }
+
+      } catch (error) {
+
+        respuesta.textContent = "Hubo un problema. Revisa tu conexión.";
+
+      }
+
+    });
+
+  </script>
 
 </body>
 </html>
